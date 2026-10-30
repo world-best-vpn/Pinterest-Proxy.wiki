@@ -10,7 +10,7 @@
 
 ## **如何使用 ViewTurbo 访问 Pinterest？**  
 1. **下载并安装 ViewTurbo**  
-   - 访问官网：[ViewTurbo 官网](https://viewturbo.github.io/web/)  
+   - 访问官网：[ViewTurbo 官网](https://viewturbo.net)  
    - 根据设备选择合适的版本进行安装。  
 
 2. **设置代理**  
@@ -21,4 +21,4 @@
    - 连接 ViewTurbo 后，打开 Pinterest，尽情探索全球创意内容！  
 
 ## **立即体验 ViewTurbo**  
-点击进入 [ViewTurbo 官网](https://viewturbo.github.io/web/)，快速配置代理，轻松访问 Pinterest，让你的创意灵感不受限制！🚀  
+点击进入 [ViewTurbo 官网](https://viewturbo.net)，快速配置代理，轻松访问 Pinterest，让你的创意灵感不受限制！🚀  
